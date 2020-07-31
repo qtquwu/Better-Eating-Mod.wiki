@@ -2,3 +2,8 @@
 
 ### Version 0.1.0:
 * Initial Release
+
+### Version 0.2.0:
+* Added server support (server does not need mod!)
+* Added new config options to toggle what is restricted by the food timer
+* Made some technical changes to make the code more robust
