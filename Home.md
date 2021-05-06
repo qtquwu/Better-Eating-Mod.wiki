@@ -10,3 +10,6 @@
 
 ### Version 0.2.1:
 * Updated mod to 1.16.2+
+
+### Version 0.3.0:
+* Now the timer restricts use of all non-food items (configurable)
