@@ -13,3 +13,9 @@
 
 ### Version 0.3.0:
 * Now the timer restricts use of all non-food items (configurable)
+
+### Version 0.4.0:
+* Fixed a bug where the timer didn't actually restrict the use of all non-food items (items that were used on blocks, such as hoes, weren't restricted)
+* Now the timer restricts entity interactions, such as shearing sheep (configurable)
+* Now the timer is activated when drinking potions as well
+* Significant technical design changes
