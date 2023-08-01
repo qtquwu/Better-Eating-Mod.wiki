@@ -16,6 +16,7 @@
 
 ### Version 0.4.0:
 * Fixed a bug where the timer didn't actually restrict the use of all non-food items (items that were used on blocks, such as hoes, weren't restricted)
+    * Shields are exempt from this restriction, because there's no reason for them not to be
 * Now the timer restricts entity interactions, such as shearing sheep (configurable)
 * Now the timer is activated when drinking potions as well
 * Significant technical design changes
